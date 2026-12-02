@@ -1,73 +1,74 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Matthew Morrone, a backend and full-stack software engineer in Philadelphia. Selected work includes Kioku Reader and Diachron DB.">
-    <meta property="og:title" content="Matthew Morrone · Software Engineer">
-    <meta property="og:url" content="https://matthewmorrone.com/">
-    <meta property="og:image" content="https://matthewmorrone.com/img/me.jpg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matthew Morrone, software engineer in Philadelphia</title>
+    <meta name="description" content="Matthew Morrone is a backend and full-stack software engineer in Philadelphia. He writes Java, TypeScript and SQL for work and builds language tools on the side, including Kioku and Diachron DB.">
+    <link href="img/psi-black.png" rel="shortcut icon" id="psi-black" type="image/x-icon">
+    <link href="img/psi-white.png" rel="shortcut icon" id="psi-white" type="image/x-icon">
+    <meta property="og:title" content="Matthew Morrone, software engineer in Philadelphia">
+    <meta property="og:url" content="https://www.matthewmorrone.com/">
+    <meta property="og:image" content="https://www.matthewmorrone.com/img/me.jpg">
     <meta property="og:type" content="website">
-    <meta property="og:description" content="Backend and full-stack software engineer in Philadelphia.">
-    <link rel="icon" href="img/psi-black.png" type="image/png">
-    <link rel="icon" href="img/psi-white.png" type="image/png" media="(prefers-color-scheme: dark)">
-    <link rel="stylesheet" href="index.css?v=a8c819f8">
-    <title>Matthew Morrone · Software Engineer</title>
+    <meta property="og:description" content="Backend and full-stack software engineer in Philadelphia. Builds language tools on the side.">
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="index.css?v=2026b">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header class="intro">
-        <div>
-            <p class="role">Backend &amp; full-stack software engineer</p>
-            <h1>Matthew Morrone</h1>
-            <p>I build and maintain Java and TypeScript services and SQL-backed applications. I’m based in Philadelphia and build language tools in my spare time.</p>
-            <nav class="links" aria-label="Contact and résumé">
-                <a class="primary" href="resume/resume_mrm_2026.pdf">Résumé <span>(PDF)</span></a>
-                <a href="https://github.com/matthewmorrone">GitHub</a>
-                <a href="https://www.linkedin.com/in/matthewmorrone1">LinkedIn</a>
-                <a href="mailto:matthewmorrone1@gmail.com">Email</a>
-            </nav>
-        </div>
-        <img class="portrait" src="img/me.jpg" alt="Matthew Morrone" width="128" height="128">
+    <header>
+        <h1>Matthew Morrone</h1>
     </header>
-
-    <main>
-        <h2>Selected work</h2>
-        <div class="projects">
-            <article class="project">
-                <div class="project-copy">
-                    <h3>Kioku Reader</h3>
-                    <p>An iPhone app for reading and studying Japanese. I built its offline SQLite dictionary and on-device audio alignment, which highlights words as a recording plays.</p>
-                    <p class="stack">Swift · SQLite · Core ML</p>
-                    <div class="links">
-                        <a href="https://apps.apple.com/us/app/kioku-reader-learn-japanese/id6761954675">App Store &amp; demo</a>
-                        <a href="https://github.com/matthewmorrone/Kioku">Source code</a>
-                    </div>
-                </div>
-                <img class="kioku-preview" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/c6/a5/53c6a596-1fde-a88c-2b29-6ae908be67e9/01-karaoke-REVIEW-1284x2778.png/314x680bb.webp" alt="Kioku Reader’s karaoke-style word highlighting" width="157" height="340">
-            </article>
-            <article class="project">
-                <div class="project-copy">
-                    <h3>Diachron DB</h3>
-                    <p>A searchable database of historical sound changes across languages. I built the query interface and imported data from Index Diachronica so readers can filter by sound, language transition, and phonological context.</p>
-                    <p class="stack">PHP · MySQL · JavaScript</p>
-                    <div class="links">
-                        <a href="/diachron-db">Live demo</a>
-                        <a href="https://github.com/matthewmorrone/diachron-db">Source code</a>
-                    </div>
-                </div>
-            </article>
-        </div>
-
-        <section class="more" aria-labelledby="other-projects">
-            <h2 id="other-projects">Other projects</h2>
-            <ul class="links">
+    <div class="content">
+        <aside class="left">
+            <h2>Projects</h2>
+            <ul>
+                <li><a href="https://apps.apple.com/us/app/kioku-reader-learn-japanese/id6761954675">Kioku</a></li>
+                <li><a href="/diachron-db">Diachron</a></li>
                 <li><a href="/flash">Flash</a></li>
-                <li><a href="/ipa">IPA tools</a></li>
-                <li><a href="/morse">Morse code trainer</a></li>
+                <li><a href="/ipa">IPA</a></li>
+                <li><a href="/morse">Morse</a></li>
                 <li><a href="/space/spiral">Galaxy</a></li>
                 <li><a href="/chess">Chess</a></li>
             </ul>
-        </section>
-    </main>
+        </aside>
+        <main>
+            <div class="card">
+                <ul class="contact">
+                    <li>Email: <a class="email" href="#" rel="nofollow">Email Me</a></li>
+                    <li>LinkedIn: <a href="https://www.linkedin.com/in/matthewmorrone1" target="_blank">Matthew Morrone</a></li>
+                    <li>GitHub: <a href="https://github.com/matthewmorrone" target="_blank">matthewmorrone</a></li>
+                    <li>Facebook: <a href="https://facebook.com/matthewmorrone" target="_blank">matthewmorrone</a></li>
+                    <li>Résumé: <a href="/resume/resume_mrm_2026.pdf" target="_blank">PDF</a></li>
+                </ul>
+                <img src="img/me.jpg" alt="Matthew Morrone" width="123">
+            </div>
+            <details class="about">
+                <summary>About</summary>
+                <p class="lede">I'm a software engineer in Philadelphia. At work I write Java and TypeScript services and the SQL behind them. On my own time I build tools for studying languages.</p>
+                <h2>Kioku</h2>
+                <p>An iPhone app for reading Japanese. The dictionary is a SQLite database that works offline, and a Core ML model lines text up with audio on the device so each word lights up as it's spoken. <a href="https://github.com/matthewmorrone/Kioku">Source</a></p>
+                <h2>Diachron DB</h2>
+                <p>A database of historical sound changes between languages, imported from the Index Diachronica. You can filter by the sound, the pair of languages, and the sounds around it. Written in PHP and MySQL. <a href="/diachron-db">Try it</a> or read the <a href="https://github.com/matthewmorrone/diachron-db">source</a>.</p>
+            </details>
+        </main>
+        <aside class="right"></aside>
+    </div>
+    <footer>
+        <ul>
+            <li><a href="/"><img id="icon" src="img/psi-black.png" height="18" width="18" alt="Home"></a></li>
+            <li>&copy;&nbsp;<span id="year">2026</span> Matthew Morrone</li>
+            <li><a href="https://www.linkedin.com/in/matthewmorrone1" title="LinkedIn" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></li>
+            <li><a href="https://github.com/matthewmorrone" title="GitHub" target="_blank"><i class="fa-brands fa-github"></i></a></li>
+            <li><a href="https://facebook.com/matthewmorrone" title="Facebook" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
+        </ul>
+    </footer>
+    <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+    <script src="icon.js" defer></script>
+    <script src="index.js" defer></script>
 </body>
 </html>
